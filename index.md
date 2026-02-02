@@ -1,3 +1,11 @@
+---
+title: Privacy Policy
+---
+
+# Privacy Policy
+...
+
+
 **Privacy Policy — LottoScope**
 **Effective date:** February 2, 2026
 
