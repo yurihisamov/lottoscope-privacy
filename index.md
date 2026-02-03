@@ -1,12 +1,4 @@
----
-title: Privacy Policy
----
-
-# Privacy Policy
-...
-
-
-**Privacy Policy — LottoScope**
+# Privacy Policy — LottoScope
 **Effective date:** February 2, 2026
 
 ### 1. Who we are
